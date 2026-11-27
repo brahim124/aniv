@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7eee8">
+<title>رحمة، يومك أجمل 🌷</title>
+<style>
+:root{
+  --cream:#fbf7f1; --paper:#fffdf9; --pink:#e9c9c8; --rose:#bd8588;
+  --deep:#76565a; --gold:#c5a46b; --ink:#57484a; --muted:#927e7c;
+  --line:#eadbd2; --shadow:0 18px 55px rgba(105,73,72,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0; color:var(--ink); font-family:Tahoma,Arial,sans-serif; line-height:1.9;
+ background:radial-gradient(circle at 12% 8%,#f1dedd 0,transparent 24rem),
+            radial-gradient(circle at 90% 35%,#efe3d3 0,transparent 26rem),var(--cream);
+}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(920px,92%);margin:auto;padding:26px 0 60px}
+.hero{
+ position:relative; overflow:hidden; text-align:center; padding:60px 22px 48px;
+ border:1px solid rgba(197,164,107,.45); border-radius:30px;
+ background:linear-gradient(145deg,rgba(255,253,249,.97),rgba(248,235,229,.96));
+ box-shadow:var(--shadow);
+}
+.hero:before,.hero:after{content:"";position:absolute;width:130px;height:130px;border:1px solid #d9bd9c;border-radius:50%;opacity:.45}
+.hero:before{top:-78px;right:-48px}.hero:after{bottom:-82px;left:-45px}
+.ornament{color:var(--gold);letter-spacing:9px;font-size:20px}
+.eyebrow{color:var(--rose);font-size:13px;letter-spacing:2px;margin:12px 0}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.3;color:var(--deep);margin:8px 0}
+.subtitle{max-width:590px;margin:12px auto;color:var(--muted)}
+.date-pill{display:inline-flex;gap:10px;align-items:center;margin:20px 0 8px;padding:8px 18px;border:1px solid #dfc9ad;border-radius:99px;background:#fffaf4;color:var(--deep)}
+.hero-btn,.action{
+ border:0;border-radius:999px;padding:12px 23px;background:var(--deep);color:white;
+ box-shadow:0 8px 18px rgba(118,86,90,.18);transition:.2s
+}
+.hero-btn:hover,.action:hover{transform:translateY(-2px);background:#65474b}
+.section{margin-top:24px;padding:28px 24px;background:rgba(255,253,249,.91);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
+.section h2{margin:0 0 10px;color:var(--deep);font-size:23px}
+.kicker{color:var(--gold);font-size:12px;letter-spacing:2px}
+.memory{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.memory div{padding:17px 12px;border-radius:18px;text-align:center;background:#fbf2ed;border:1px solid #efdfd8}
+.memory b{display:block;color:var(--rose);font-size:22px}
+.note{background:linear-gradient(135deg,#fbf1ed,#fffaf4);border-right:3px solid var(--gold);padding:17px 18px;border-radius:14px}
+.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.choice{border:1px solid var(--line);background:#fffaf6;border-radius:14px;padding:12px;color:var(--ink);text-align:right}
+.choice:hover{border-color:var(--rose);background:#f9eeeb}
+.choice.selected{border-color:var(--rose);background:#f3e1df}
+.feedback{min-height:30px;color:var(--rose);font-weight:bold;margin-top:12px}
+.wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.wish{min-height:118px;border:1px solid #e7d4c9;background:linear-gradient(145deg,#fffaf6,#f7e9e5);border-radius:18px;padding:16px 12px;color:var(--deep);text-align:center}
+.wish span{display:block;font-size:26px;margin-bottom:4px}
+.wish small{display:block;color:var(--muted);margin-top:6px}
+.wish.open{background:#fffdf9;border-color:var(--gold)}
+.final{text-align:center;background:linear-gradient(145deg,#fffaf5,#f4e4df)}
+.final .big{font-size:34px}
+footer{text-align:center;color:#a18d88;font-size:12px;padding:24px 10px}
+.pearl{color:#c4a77e}
+@media(max-width:650px){.memory{grid-template-columns:1fr}.wishes{grid-template-columns:1fr 1fr}.quiz-options{grid-template-columns:1fr}.hero{padding:48px 18px 38px}.section{padding:23px 17px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <header class="hero">
+  <div class="ornament">✧ ❀ <span class="pearl">•</span> ❀ ✧</div>
+  <div class="eyebrow">28 NOVEMBRE · يوم مميّز</div>
+  <h1>رحمة، اليوم يومك! 🌷</h1>
+  <p class="subtitle">خمسة وعشرون عاماً من الحكايات والأفكار الجميلة… وهذه مفاجأة صغيرة للاحتفال بك وبكل الأشياء التي تحبينها.</p>
+  <div class="date-pill">🎂 28 نوفمبر <span class="pearl">|</span> 25 سنة</div><br>
+  <button class="hero-btn" onclick="document.getElementById('memory').scrollIntoView({behavior:'smooth'})">ابدئي المفاجأة ✨</button>
+  <div class="ornament" style="margin-top:22px">ــــــــــ <span class="pearl">❀</span> ــــــــــ</div>
+ </header>
+
+ <section class="section" id="memory">
+  <div class="kicker">حكاية صداقة</div>
+  <h2>من السنة الثانية ثانوي… إلى اليوم 💛</h2>
+  <p>من أيام شعبة الإعلامية بدأت الحكاية، ومع مرور السنوات بقيت الذكريات والمواقف والضحكات جزءاً جميلاً من الطريق. واليوم نضيف ذكرى جديدة إلى القائمة!</p>
+  <div class="memory">
+   <div><b>25</b> سنة من العمر</div>
+   <div><b>28</b> نوفمبر، يومك</div>
+   <div><b>∞</b> أمنيات جميلة للمستقبل</div>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="kicker">اختبار خفيف</div>
+  <h2>قدّاش نعرفوا على ذوق رحمة؟ ☕</h2>
+  <p>اختاري الإجابة الأقرب إليك… هذا اختبار للمرح فقط!</p>
+  <div id="quiz">
+   <p><b>1. ما المشروب الذي يرافق لحظاتك الجميلة؟</b></p>
+   <div class="quiz-options">
+    <button class="choice" onclick="answer(this,false)">🍵 الشاي</button>
+    <button class="choice" onclick="answer(this,true)">☕ القهوة</button>
+   </div>
+   <p><b>2. أي عالم يذكّرك بطفولتك؟</b></p>
+   <div class="quiz-options">
+    <button class="choice" onclick="answer(this,true)">🎶 أغاني سبيستون</button>
+    <button class="choice" onclick="answer(this,false)">🎮 ألعاب الفيديو</button>
+   </div>
+   <p><b>3. أي نشاط يشبه عالمك الإبداعي؟</b></p>
+   <div class="quiz-options">
+    <button class="choice" onclick="answer(this,true)">🎨 الرسم والأعمال اليدوية</button>
+    <button class="choice" onclick="answer(this,false)">🏃‍♀️ الرياضة</button>
+   </div>
+   <div class="feedback" id="feedback" aria-live="polite"></div>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="kicker">افتحي أمنياتك</div>
+  <h2>ستّ مفاجآت صغيرة لكِ 🎁</h2>
+  <p>اضغطي على كل بطاقة لتكتشفي أمنية مخبّأة.</p>
+  <div class="wishes">
+   <button class="wish" onclick="reveal(this,'☕')"><span>☕</span>استراحة قهوة<small>اضغطي للكشف</small></button>
+   <button class="wish" onclick="reveal(this,'🌷')"><span>🌷</span>باقة ورد<small>اضغطي للكشف</small></button>
+   <button class="wish" onclick="reveal(this,'🍫')"><span>🍫</span>قطعة حلوة<small>اضغطي للكشف</small></button>
+   <button class="wish" onclick="reveal(this,'🎨')"><span>🎨</span>فكرة جديدة<small>اضغطي للكشف</small></button>
+   <button class="wish" onclick="reveal(this,'🎶')"><span>🎶</span>ذكريات جميلة<small>اضغطي للكشف</small></button>
+   <button class="wish" onclick="reveal(this,'🧸')"><span>🧸</span>فرحة طفولية<small>اضغطي للكشف</small></button>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="kicker">إلى صاحبة الأنامل المبدعة</div>
+  <h2>كل فكرة جميلة تبدأ بخيال 🎨</h2>
+  <p>بين الرسم والأعمال اليدوية، وبين الألوان والتفاصيل الصغيرة، لديكِ قدرة جميلة على تحويل الأشياء البسيطة إلى لمسات مميزة. نتمنى أن تبقى أفكارك متجددة، وأن يحمل لكِ كل يوم إلهاماً وفرصة جديدة لتصنعي شيئاً تحبينه.</p>
+  <div class="note">ومن عالم الطفولة الذي تحبينه: نتمنى أن تبقى ضحكات الأطفال حولك كثيرة، وأن تجدي في عملك كل يوم سبباً جديداً للفرح والرضا. 🌼</div>
+ </section>
+
+ <section class="section final">
+  <div class="big">🌸 🎂 🌸</div>
+  <h2>عيد ميلاد سعيد يا رحمة!</h2>
+  <p>ربي يجعل عامك الجديد مليئاً بالخير والطمأنينة والنجاح، ويحقق لك ما تتمنين، ويبارك في وقتك وموهبتك، ويجعل أيامك أخفّ وأجمل من الورد.</p>
+  <p><b>كل عام وأنتِ بخير، وسنة حلوة تشبه قلبك وروحك المرحة. ✨</b></p>
+  <div class="ornament">✧ <span class="pearl">❀</span> ✧</div>
+ </section>
+ <footer>صُنعت هذه المفاجأة خصيصاً ليومك الجميل · 28 نوفمبر</footer>
+</main>
+<script>
+let score=0, answered=0;
+function answer(btn,correct){
+ const group=btn.parentElement;
+ if(group.dataset.done) return;
+ group.dataset.done='1'; btn.classList.add('selected');
+ answered++;
+ if(correct){score++;document.getElementById('feedback').textContent='إجابة صحيحة! واضح أن ذوقك معروف 😄';}
+ else{document.getElementById('feedback').textContent='اختيار لطيف! نعرف أن القهوة وسبيستون والإبداع من الأشياء القريبة منك 🌷';}
+ if(answered===3) document.getElementById('feedback').textContent='أحسنتِ! نتيجتك '+score+' من 3 — الأهم أن تستمتعي بيومك! 🎉';
+}
+const messages=[
+'أتمنى أن تجدي دائماً وقتاً لفنجان قهوة هادئ ولحظة راحة ☕',
+'لتكن أيامك مليئة بالورد والأخبار الجميلة 🌷',
+'نصيبك من الحلوى والفرح كبير هذا العام 🍫',
+'أفكار جديدة، ألوان جميلة، وإبداعات تفرحك دائماً 🎨',
+'ذكريات طفولة لطيفة وأغانٍ تعيد الابتسامة 🎶',
+'لا تكبري على الأشياء الصغيرة التي تمنحك الفرح 🧸'
+];
+let idx=0;
+function reveal(btn,emoji){
+ if(btn.classList.contains('open')) return;
+ btn.classList.add('open');
+ btn.innerHTML='<span>'+emoji+'</span>'+messages[idx]+'<small>أمنية جميلة لكِ في عامك الجديد</small>';
+ idx++;
+}
+</script>
+</body>
+</html>
